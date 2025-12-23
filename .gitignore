@@ -1,0 +1,7 @@
+# 编译产物
+*.o
+parser_app
+# 需忽略的文件
+tmpfile
+# GDB 日志
+core
